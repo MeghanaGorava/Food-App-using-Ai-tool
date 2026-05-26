@@ -3,7 +3,6 @@ import LandingPage from './pages/LandingPage';
 import Register from './pages/Register';
 import Login from './pages/Login';
 import CustomerDashboard from './pages/CustomerDashboard';
-import CustomerDashboard from './pages/CustomerDashboard';
 import RestaurantDashboard from './pages/RestaurantDashboard';
 import Menu from './pages/Menu';
 import OrderStatus from './pages/OrderStatus';
